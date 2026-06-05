@@ -6,14 +6,12 @@ import csv
 import time  # ← CSV保存に必要
 
 from heart_api import heart_api
-from turn_api import turn_api
 from id_api import id_api
 from flask import send_file, jsonify
 from datetime import datetime, timedelta
 
 app = Flask(__name__, static_folder='static')
 app.register_blueprint(heart_api)
-app.register_blueprint(turn_api)
 app.register_blueprint(id_api)
 
 clients = {}
